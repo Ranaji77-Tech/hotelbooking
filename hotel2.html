@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>REGUS ROYAL | Luxury Hotel</title>
+
+<style>
+
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+body{
+	background:wheat;
+	font-family:Arial;
+	color:black;
+}
+
+/* HEADER */
+
+#a{
+	height:90px;
+	line-height:90px;
+	text-align:center;
+	background:darkslategray;
+	color:gold;
+	font-family:Georgia;
+	font-size:40px;
+	letter-spacing:2px;
+}
+
+/* NAVIGATION */
+
+nav{
+	background:black;
+	text-align:center;
+	padding:5px;
+}
+
+nav a{
+	text-decoration:none;
+}
+
+button{
+	padding:8px 18px;
+	margin:3px;
+	background:gold;
+	color:black;
+	border:1px solid gold;
+	border-radius:20px;
+	cursor:pointer;
+	font-weight:bold;
+}
+
+button:hover{
+	background:white;
+	color:darkslategray;
+}
+
+/* VIDEO */
+
+.video{
+	width:100%;
+	height:450px;
+	position:relative;
+	overflow:hidden;
+}
+
+.video video{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+}
+
+.heroText{
+	position:absolute;
+	top:50%;
+	left:50%;
+	transform:translate(-50%,-50%);
+	text-align:center;
+	color:white;
+	background:rgba(0,0,0,0.5);
+	padding:25px;
+	border-radius:10px;
+}
+
+.heroText h2{
+	color:gold;
+	font-size:36px;
+	margin-bottom:10px;
+}
+
+.heroText p{
+	color:white;
+	margin-bottom:15px;
+}
+
+.heroButton{
+	background:gold;
+	color:black;
+	padding:10px 20px;
+	border-radius:20px;
+	text-decoration:none;
+	font-weight:bold;
+}
+
+.heroButton:hover{
+	background:white;
+}
+
+/* CONTENT */
+
+#content{
+	width:85%;
+	margin:20px auto;
+	background:white;
+	padding:20px;
+	border-radius:10px;
+	box-shadow:0 3px 10px gray;
+}
+
+h2{
+	text-align:center;
+	color:darkgoldenrod;
+	margin:15px 0 10px;
+}
+
+p{
+	font-size:16px;
+	line-height:1.5;
+}
+
+/* TABLE */
+
+table{
+	width:100%;
+	border-collapse:collapse;
+	margin-top:15px;
+}
+
+th{
+	background:darkslategray;
+	color:gold;
+}
+
+th,td{
+	border:1px solid gray;
+	padding:10px;
+	text-align:center;
+}
+
+tr:hover{
+	background:lightyellow;
+}
+
+/* FEATURES */
+
+.features{
+	display:flex;
+	flex-wrap:wrap;
+	gap:15px;
+	justify-content:center;
+	margin-top:15px;
+}
+
+.feature{
+	width:30%;
+	min-width:200px;
+	padding:15px;
+	text-align:center;
+	background:beige;
+	border:1px solid gray;
+	border-radius:10px;
+}
+
+.feature:hover{
+	background:lightyellow;
+	transform:translateY(-3px);
+}
+
+.icon{
+	font-size:30px;
+}
+
+.feature h3{
+	color:darkgoldenrod;
+	margin:8px;
+}
+
+.feature p{
+	text-align:center;
+	font-size:14px;
+}
+
+/* FOOTER */
+
+footer{
+	background:darkslategray;
+	color:gold;
+	text-align:center;
+	padding:15px;
+	margin-top:20px;
+}
+
+footer p{
+	color:gold;
+	text-align:center;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+	#a{
+		height:75px;
+		line-height:75px;
+		font-size:28px;
+	}
+
+	button{
+		font-size:12px;
+		padding:7px 12px;
+	}
+
+	.video{
+		height:350px;
+	}
+
+	.heroText{
+		width:90%;
+		padding:15px;
+	}
+
+	.heroText h2{
+		font-size:26px;
+	}
+
+	#content{
+		width:94%;
+		padding:15px;
+	}
+
+	.feature{
+		width:100%;
+	}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="a"> REGUS ROYAL </h1>
+
+<nav>
+
+<a href="hotel2.html">
+<button>Home</button>
+</a>
+
+<a href="booking5.php">
+<button>Booking</button>
+</a>
+
+<a href="conference.php">
+<button>Hall booking</button>
+</a>
+
+<a href="contact.php">
+<button>Contact Us</button>
+</a>
+
+</nav>
+
+<div class="video">
+
+<video autoplay muted loop>
+
+<source src="video1.mp4" type="video/mp4">
+
+Your browser does not support the video tag.
+
+</video>
+
+<div class="heroText">
+
+<h2>Welcome to REGUS ROYAL</h2>
+
+<p>Experience Luxury • Comfort • Elegance</p>
+
+<a href="booking5.php" class="heroButton">
+Book Your Stay
+</a>
+
+</div>
+
+</div>
+
+<div id="content">
+
+<h2>About REGUS ROYAL</h2>
+
+<p>
+Regus Royal is a luxury hotel that offers comfort, elegance,
+and world-class hospitality. Our spacious rooms, delicious
+cuisine, and friendly staff ensure every guest enjoys a
+relaxing and memorable stay.
+</p>
+
+<p>
+Whether you are visiting for business, a family vacation,
+wedding celebration, or a special occasion, Regus Royal is
+the perfect destination for comfort and luxury.
+</p>
+
+<h2>Our Facilities</h2>
+
+<table>
+
+<tr>
+<th>Facility</th>
+<th>Availability</th>
+</tr>
+
+<tr>
+<td>🏨 Luxury Rooms</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>🍽️ Restaurant</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>💼 Conference Hall</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>📶 Free Wi-Fi</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>🏊 Swimming Pool</td>
+<td>Available</td>
+</tr>
+
+<tr>
+<td>🚗 Parking</td>
+<td>Free</td>
+</tr>
+
+<tr>
+<td>🛎️ 24×7 Room Service</td>
+<td>Available</td>
+</tr>
+
+</table>
+
+<h2>Why Choose REGUS ROYAL?</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<span class="icon">🛏️</span>
+
+<h3>Luxury Rooms</h3>
+
+<p>
+Comfortable and spacious rooms for a relaxing stay.
+</p>
+
+</div>
+
+<div class="feature">
+
+<span class="icon">🍽️</span>
+
+<h3>Fine Dining</h3>
+
+<p>
+Delicious Indian, Chinese and Continental food.
+</p>
+
+</div>
+
+<div class="feature">
+
+<span class="icon">💼</span>
+
+<h3>Conference Hall</h3>
+
+<p>
+Modern facilities for meetings and business events.
+</p>
+
+</div>
+
+<div class="feature">
+
+<span class="icon">🏊</span>
+
+<h3>Swimming Pool</h3>
+
+<p>
+Relax and enjoy our beautiful swimming pool.
+</p>
+
+</div>
+
+<div class="feature">
+
+<span class="icon">📶</span>
+
+<h3>Free Wi-Fi</h3>
+
+<p>
+Free Wi-Fi is available throughout the hotel.
+</p>
+
+</div>
+
+<div class="feature">
+
+<span class="icon">🛎️</span>
+
+<h3>24×7 Service</h3>
+
+<p>
+Friendly staff are available 24 hours a day.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>✦ REGUS ROYAL HOTEL ✦</p>
+
+<p>
+&copy; <?php echo date("Y"); ?> REGUS ROYAL HOTEL |
+We Look Forward to Welcoming You!
+</p>
+
+</footer>
+
+</body>
+</html>
